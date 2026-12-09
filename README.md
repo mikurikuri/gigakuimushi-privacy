@@ -4,4 +4,5 @@ Android アプリ「ギガくい虫」のプライバシーポリシーを GitHu
 
 - 公開URL：https://mikurikuri.github.io/gigakuimushi-privacy/privacy-policy.html
 - 原稿：本体リポジトリ `docs/play/privacy-policy.md`
-- 応援ページ（Ko-fi）：https://ko-fi.com/mikuri762
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/H8Y12BXTMY)
